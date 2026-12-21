@@ -4,6 +4,8 @@
 
 **装之前先扫。Skill、MCP 配置、GGUF——别让 Agent 先跑了再说。**
 
+![install-guard — terminal](assets/demo.svg)
+
 ```bash
 PYTHONPATH=src python -m install_guard path/to/skill-folder
 PYTHONPATH=src python -m install_guard mcp.json model.gguf package.zip --json
